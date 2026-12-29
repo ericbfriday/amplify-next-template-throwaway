@@ -28,6 +28,7 @@
     "typescript": "^5.6.2"
   },
   "overrides": {
+    "@graphql-tools/schema": "^10.1.5",
     "@graphql-tools/utils": "^12.1.0",
     "glob@^10.0.0": "^14.0.9",
     "glob@^11.1.0": "^14.0.9",
